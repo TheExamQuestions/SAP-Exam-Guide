@@ -74,7 +74,7 @@ C\_THR87\_2611 Revision Notes are study resources designed to help candidates re
 
 Revision notes make it easier to revisit important topics, improve knowledge retention, identify learning gaps, and organise study sessions effectively.
 
-**Are C****\_****THR87****\_****2611 Revision Notes suitable for beginners?**
+**Are C**\_**THR87**\_**2611 Revision Notes suitable for beginners?**
 
 Yes. Beginners can use revision notes alongside comprehensive learning materials to understand fundamental concepts and gradually build their subject knowledge.
 
