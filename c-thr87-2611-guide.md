@@ -1,7 +1,7 @@
 **Prepare Smarter with C\_THR87\_2611 Revision Notes**
 ======================================================
 
-Prepare effectively with **C****\_****THR87****\_****2611 Revision Notes**. Review important concepts, strengthen your subject knowledge, and improve your exam preparation with organised revision materials designed to support your certification journey.
+Prepare effectively with C\_THR87\_2611 Revision Notes. Review important concepts, strengthen your subject knowledge, and improve your exam preparation with organised revision materials designed to support your certification journey.
 
 **Build a Strong Foundation with C\_THR87\_2611 Revision Notes**
 ----------------------------------------------------------------
